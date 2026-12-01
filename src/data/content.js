@@ -3,6 +3,7 @@ const content = {
     "items": [
       "About",
       "Experience",
+      "Research",
       "Projects",
       "Skills"
     ]
@@ -64,6 +65,31 @@ const content = {
           "Proposed and implemented an LSTM encoder-decoder to predict stopping sequences, addressing limitations of TSP solvers for last-mile delivery under non-stationary conditions (e.g. traffic, weather) and asymmetric cost matrices.",
           "Investigated weight initialization algorithms from major categories, including random-based, structured, and evolutionary and nature-based initializations, whose performance is highly sensitive to the initialization scheme.",
           "Utilized attention mechanisms to capture context-dependent relationships matching experienced drivers in field tests."
+        ]
+      }
+    ]
+  },
+  "research": {
+    "entries": [
+      {
+        "title": "Graph Machine Learning Research",
+        "subtitle": "ML Research · Industrial partner: Los Alamos National Laboratory",
+        "description": "Investigated whether graphlet features could make node classification more interpretable and preserve higher-order network structure during graph condensation, which builds smaller synthetic graphs to reduce the cost of training. Built a logistic regression classifier on graphlet counts from a 300-node synthetic network, achieving 85.6% held-out accuracy and recovering the expected coefficient signs for triangles (positive) and three-node paths (negative). Evaluated graphlet-based compression as an alternative to GNN-driven graph condensation, comparing structural fidelity, predictive accuracy, runtime, and memory requirements across real graph datasets and downstream tasks.",
+        "tech": [
+          "Graphlets",
+          "Graph Condensation",
+          "GNNs",
+          "Logistic Regression"
+        ]
+      },
+      {
+        "title": "Classification of Non-Abelian Simple Groups Ordered Up To 168",
+        "subtitle": "Abstract Algebra Math Research",
+        "description": "Proved the only non-abelian simple group of order < 168 is the Alternating Group by leveraging Sylow & Cayley theorems. Derived constraints on group orders with the Sylow subgroup intersection theorem, and identified normal subgroups & cosets.",
+        "tech": [
+          "Group Theory",
+          "Sylow Theorems",
+          "Cayley's Theorem"
         ]
       }
     ]
