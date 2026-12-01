@@ -38,14 +38,13 @@ const content = {
       },
       {
         "company": "Adobe Inc",
-        "role": "Machine Learning Engineer Intern · Adobe Express Agentic AI",
+        "role": "Machine Learning Engineer Intern",
         "date": "May – August 2025 · Seattle, WA",
         "bullets": [
-          "Built a prompt management service integrating Langfuse, using a Hash Map for environment-specific version resolution and an LRU Cache for prompt retrieval, cutting iteration time by 75% from > 2 hours to ~ 30 minutes.",
-          "Fine-tuned SentenceTransformers with contrastive learning and in-batch negatives to retrieve canonical intent-entity pairs via cosine similarity, mapping semantically equivalent advertiser prompts into consistent creative controls.",
-          "Engineered an incremental conversation summarization pipeline using Claude Opus API, applying token-budget thresholds and sliding-window context retention to compress older messages across 10,000+ daily conversations.",
-          "Implemented persistent agent memory via MCP tools with schema-validated CRUD operations, idempotent writes, and optimistic concurrency control to prevent duplicate or conflicting updates across hourly user preference writes.",
-          "Built an automated LLM regression testing framework using Langfuse and GitHub Actions, utilizing bounded asynchronous task queues and concurrent workers to compare prompt versions and validate MCP tool execution."
+          "Trained SentenceTransformers extracting (intent, entity) and scaled training across prompts with in-batch negatives, gradient accumulation, and token length match, expanding 4x train batch size while reducing GPU memory overhead.",
+          "Built a centralized prompt retrieval and management service integrating Langfuse for generative creative workflows, reducing prompt iteration time by 75% from 2 hours to 30 minutes, enabling 50+ engineers to test LLM prompts.",
+          "Developed an MCP server with GraphQL integration for persistent LLM memory CRUD operations, supporting 1,000+ hourly creative preference updates with structured retrieval and modification of assistant state.",
+          "Built automated LLM evaluation infrastructure integrating Langfuse and GitHub Actions CI/CD, testing MCP tool execution and prompt variations across 30+ evaluation datasets to detect behavioral regressions."
         ]
       },
       {
