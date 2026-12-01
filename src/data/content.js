@@ -5,6 +5,7 @@ const content = {
       "Experience",
       "Research",
       "Projects",
+      "Awards",
       "Skills"
     ]
   },
@@ -151,7 +152,17 @@ const content = {
     ]
   },
   "awards": {
-    "entries": []
+    "entries": [
+      {
+        "title": "Vietnam Math Olympiad",
+        "amount": "Gold Medal",
+        "description": "Top 12."
+      },
+      {
+        "title": "Asia Pacific Math Olympiad",
+        "amount": "Silver Medal"
+      }
+    ]
   },
   "skills": {
     "categories": [

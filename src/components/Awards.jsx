@@ -41,7 +41,7 @@ export default function Awards() {
                 {award.amount}
               </span>}
             </div>
-            <p className="text-text-secondary text-sm leading-relaxed">{award.description}</p>
+            {award.description && <p className="text-text-secondary text-sm leading-relaxed">{award.description}</p>}
           </motion.div>
         ))}
       </div>
