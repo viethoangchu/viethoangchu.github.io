@@ -27,13 +27,13 @@ const content = {
     "entries": [
       {
         "company": "Intercontinental Exchange",
-        "role": "Data and Machine Learning Intern",
-        "date": "May – August 2026 · Atlanta, GA",
+        "role": "Quantitative Research Intern",
+        "date": "June – August 2026 · Atlanta, GA",
         "bullets": [
-          "Engineered an end-of-month property dataset in PySpark using as-of joins, rolling & expanding statistics, interaction terms, lagged features, and converting timestamped records into next-month target labels across 500K+ properties.",
-          "Modeled next-month activity with logistic regression vs gradient-boosted trees; used recursive feature elimination, walk-forward CV & train-validation gap tracking to limit overfitting, achieving 0.92 train and 0.87 test F1 scores.",
-          "Built a Transformer decoder to predict a property’s next event; improved test accuracy from 68% to 85% using random recent-window masks and tokenization with tuned percentile-based bucketing for time gap & property value.",
-          "Reduced inference latency by 76%: coded a KV cache bound by an LRU eviction policy and limited each worker to 1 compute thread to cut repeated sequence computation and CPU contention, while maintaining concurrent request throughput."
+          "Engineered end-of-month property dataset in Python + Spark SQL using as-of joins, rolling statistics, interaction terms, lagged features, and converting timestamped records into next month target labels across 500K+ properties.",
+          "Modeled next month activity with logistic regression vs gradient-boosted trees; used recursive feature elimination, walk-forward CV & train-validation gap tracking to limit overfitting, achieving 0.92 train and 0.87 test F1 scores.",
+          "Built a Transformer decoder to predict a property’s next event; improved Test Accuracy from 68% to 85% using random recent-window masks and tokenization with tuned percentile-based bucketing for time gap & property value.",
+          "Reduced 76% inference latency: coded a KV cache bound by LRU eviction policy and limited 1 compute thread per worker to cut repeated sequence computation and CPU contention, while maintaining concurrent request throughput."
         ]
       },
       {
