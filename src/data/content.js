@@ -123,14 +123,14 @@ const content = {
         "link": null
       },
       {
-        "title": "Fantasy Premier League Player Recommendation",
-        "subtitle": "Independent Project · 2026",
-        "description": "Developed an automated agent to monitor football injury news, identify affected players, and estimate their probability of missing upcoming matches to inform Fantasy Premier League player recommendations.",
+        "title": "Fantasy Premier League Player Selection",
+        "subtitle": "Data Science Independent Project",
+        "description": "Engineered position-specific (GK, DEF, MID, FWD) features, utilizing lagged terms for recent form, average minutes, past-2-season average opposition rank, and KMeans clustering on playstyles with soft membership. Designed a Knapsack DP algorithm for budget-constrained squad optimization, using a hashmap to reduce the memory constant.",
         "tech": [
-          "News Extraction",
-          "LLM Agents",
-          "Probabilistic Modeling",
-          "Fantasy Premier League"
+          "Feature Engineering",
+          "KMeans",
+          "Dynamic Programming",
+          "Knapsack Optimization"
         ],
         "link": null
       },
