@@ -54,6 +54,20 @@ export default function Hero() {
           {content.hero.tagline}
         </p>
 
+        <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 mb-8 text-sm font-semibold">
+          {content.hero.contact.map((link) => (
+            <a
+              key={link.href}
+              href={link.href}
+              target={link.href.startsWith("http") ? "_blank" : undefined}
+              rel={link.href.startsWith("http") ? "noopener noreferrer" : undefined}
+              className="text-text-secondary hover:text-accent-yellow transition-colors"
+            >
+              {link.label}
+            </a>
+          ))}
+        </div>
+
         <div className="text-accent-mint text-base md:text-lg font-semibold h-8">
           <span>exploring </span>
           <span className="text-accent-yellow">{displayText}</span>

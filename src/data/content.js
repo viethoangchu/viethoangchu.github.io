@@ -12,6 +12,16 @@ const content = {
   "hero": {
     "name": "Viet Hoang Chu",
     "tagline": "Computer science, mathematics, and machine learning.",
+    "contact": [
+      {
+        "label": "viethoangchu@icloud.com",
+        "href": "mailto:viethoangchu@icloud.com"
+      },
+      {
+        "label": "github.com/hoang-real",
+        "href": "https://github.com/hoang-real"
+      }
+    ],
     "phrases": [
       "machine learning",
       "software engineering",
