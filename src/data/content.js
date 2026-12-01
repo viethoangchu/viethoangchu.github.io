@@ -8,7 +8,7 @@ const content = {
     ]
   },
   "hero": {
-    "name": "Hoang Chu",
+    "name": "Viet Hoang Chu",
     "tagline": "Computer science, mathematics, and machine learning.",
     "phrases": [
       "machine learning",
@@ -21,7 +21,7 @@ const content = {
     ]
   },
   "about": {
-    "bio": "I'm Hoang Chu, pursuing a combined bachelor’s and master’s in Computer Science, Mathematics, and Statistics at Pitzer College and Claremont Graduate University, graduating in May 2027.\n\nMy experience spans data and machine learning at Intercontinental Exchange, agentic AI at Adobe, quantitative development at Periwinkle Trading, and operations research at USC Marshall. My projects include open-source course scheduling, retrieval-augmented generation, and an FPL injury-news monitoring project.\n\nGPA: 3.963 undergraduate · 4.0 graduate."
+    "bio": "I'm Viet Hoang Chu, pursuing a combined bachelor’s and master’s in Computer Science, Mathematics, and Statistics at Pitzer College and Claremont Graduate University, graduating in May 2027.\n\nMy experience spans data and machine learning at Intercontinental Exchange, agentic AI at Adobe, quantitative development at Periwinkle Trading, and operations research at USC Marshall. My projects include open-source course scheduling, retrieval-augmented generation, and an FPL injury-news monitoring project.\n\nGPA: 3.963 undergraduate · 4.0 graduate."
   },
   "experience": {
     "entries": [
