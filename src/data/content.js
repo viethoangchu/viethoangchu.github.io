@@ -229,9 +229,12 @@ const content = {
           "Machine Learning",
           "Deep Learning",
           "NLP",
+          "Calculus",
           "Computer Systems",
-          "Data Structures & Algorithms",
-          "Generative AI"
+          "Data Structures & Algorithms in C++",
+          "OOP in Java",
+          "Big Data in Python",
+          "Generative AI Applications"
         ]
       }
     ]
