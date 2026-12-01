@@ -44,7 +44,18 @@ export default function Projects() {
                 project.placeholder ? "text-text-muted" : "text-text-primary"
               }`}
             >
-              {project.title}
+              {project.link ? (
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-accent-yellow transition-colors"
+                >
+                  {project.title} ↗
+                </a>
+              ) : (
+                project.title
+              )}
             </h3>
 
             {project.subtitle && <p className="text-sm text-accent-yellow mb-3">{project.subtitle}</p>}

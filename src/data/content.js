@@ -101,7 +101,8 @@ const content = {
           "Group Theory",
           "Sylow Theorems",
           "Cayley's Theorem"
-        ]
+        ],
+        "link": "https://drive.google.com/file/d/1o9ZnIgAlEt7HGpJe1u1GZrmyS0tw8Uvc/view?usp=sharing"
       }
     ]
   },
@@ -143,7 +144,7 @@ const content = {
           "Dynamic Programming",
           "Knapsack Optimization"
         ],
-        "link": null
+        "link": "https://github.com/hoang-real/My-CS/tree/5031cb09e2e30f7c0db07cade312c179a1ca2ab2/Data-Science/Fantasy-Premier-League"
       },
       {
         "title": "ImageBERT Dataset Pipeline",

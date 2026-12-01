@@ -36,7 +36,18 @@ export default function Research() {
             className="rounded-3xl p-6 transition-colors bg-bg-card hover:bg-bg-card-hover"
           >
             <h3 className="text-lg font-bold mb-2 text-text-primary">
-              {entry.title}
+              {entry.link ? (
+                <a
+                  href={entry.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-accent-yellow transition-colors"
+                >
+                  {entry.title} ↗
+                </a>
+              ) : (
+                entry.title
+              )}
             </h3>
 
             {entry.subtitle && <p className="text-sm text-accent-yellow mb-3">{entry.subtitle}</p>}
