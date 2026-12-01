@@ -33,7 +33,26 @@ const content = {
     ]
   },
   "about": {
-    "bio": "I'm Viet Hoang Chu, pursuing a combined bachelor’s and master’s in Computer Science, Mathematics, and Statistics at Pitzer College and Claremont Graduate University, graduating in December 2027.\n\nMy experience spans quantitative research at Intercontinental Exchange, machine learning engineering at Adobe, quantitative development at Periwinkle Trading, and operations research at USC Marshall. My research covers graph machine learning with Los Alamos National Laboratory and the classification of non-abelian simple groups. My projects include open-source course scheduling, retrieval-augmented generation, and Fantasy Premier League player selection.\n\nOutside of class: consulting, journalism (2 papers in the Nepali Times and 1 paper in Policy Form), soccer, datathons, and hackathons.\n\nGPA: 3.96 / 4.0."
+    "bio": "I'm Viet Hoang Chu, pursuing a combined bachelor’s and master’s in Computer Science, Mathematics, and Statistics at Pitzer College and Claremont Graduate University, graduating in December 2027.\n\nMy experience spans quantitative research at Intercontinental Exchange, machine learning engineering at Adobe, quantitative development at Periwinkle Trading, and operations research at USC Marshall. My research covers graph machine learning with Los Alamos National Laboratory and the classification of non-abelian simple groups. My projects include open-source course scheduling, retrieval-augmented generation, and Fantasy Premier League player selection.",
+    "activities": [
+      {
+        "label": "consulting"
+      },
+      {
+        "label": "journalism (2 papers in the Nepali Times and 1 paper in Policy Form)",
+        "href": "https://muckrack.com/hoang-chu"
+      },
+      {
+        "label": "soccer"
+      },
+      {
+        "label": "datathons"
+      },
+      {
+        "label": "hackathons"
+      }
+    ],
+    "gpa": "GPA: 3.96 / 4.0."
   },
   "experience": {
     "entries": [

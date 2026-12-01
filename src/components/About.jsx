@@ -27,6 +27,33 @@ export default function About() {
             <p className="text-text-secondary leading-relaxed text-base" style={{ whiteSpace: 'pre-line' }}>
               {content.about.bio}
             </p>
+            <p className="text-text-secondary leading-relaxed text-base mt-6">
+              Outside of class:{" "}
+              {content.about.activities.map((activity, i) => {
+                const last = i === content.about.activities.length - 1;
+                return (
+                  <span key={activity.label}>
+                    {last && "and "}
+                    {activity.href ? (
+                      <a
+                        href={activity.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-accent-yellow underline underline-offset-2 hover:text-accent-mint transition-colors"
+                      >
+                        {activity.label}
+                      </a>
+                    ) : (
+                      activity.label
+                    )}
+                    {last ? "." : ", "}
+                  </span>
+                );
+              })}
+            </p>
+            <p className="text-text-secondary leading-relaxed text-base mt-6">
+              {content.about.gpa}
+            </p>
           </div>
         </div>
 
